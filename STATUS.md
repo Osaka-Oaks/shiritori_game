@@ -1,13 +1,13 @@
 # 📊 Project Status Dashboard
 
-> Last updated: Tue, 15 Dec 2026 17:33:38 GMT
+> Last updated: Wed, 16 Dec 2026 08:14:49 GMT
 
 ## 🎯 Overall Health
 
 | Metric | Status | Value |
 |--------|--------|-------|
-| **Build Success Rate** | 🔴 | 44.0% |
-| **Open Issues** | 🔴 | 80 |
+| **Build Success Rate** | 🔴 | 42.0% |
+| **Open Issues** | 🔴 | 81 |
 | **Open PRs** | 🟢 | 0 |
 | **Latest Deployment** | 🔴 | in_progress |
 | **Commits (24h)** | 🟡 | 1 |
@@ -18,19 +18,19 @@
 |--------|---------|--------|-------------|
 | `2026-07-06-sy9w` | fix: Add authentication guards to preven | 🔄 | 157d ago |
 | `claude/shiritori-game-main-0qyb3h` | fix(ci): unblock unit tests and app buil | 🔄 | 161d ago |
-| `dependabot/github_actions/actions/checkout-7` | Bump actions/checkout from 4 to 7 | 🔄 | 74d ago |
-| `dependabot/github_actions/actions/github-script-9` | Bump actions/github-script from 7 to 9 | 🔄 | 74d ago |
-| `dependabot/github_actions/actions/stale-11` | Bump actions/stale from 9 to 11 | 🔄 | 74d ago |
-| `dependabot/github_actions/crazy-max/ghaction-github-labeler-6` | Bump crazy-max/ghaction-github-labeler f | 🔄 | 74d ago |
-| `dependabot/github_actions/dorny/paths-filter-4` | Bump dorny/paths-filter from 3 to 4 | 🔄 | 74d ago |
-| `dependabot/npm_and_yarn/kawaii-shiritori/baseline-browser-mapping-2.11.44` | Bump baseline-browser-mapping in /kawaii | 🔄 | 4d ago |
+| `dependabot/github_actions/actions/checkout-7` | Bump actions/checkout from 4 to 7 | 🔄 | 75d ago |
+| `dependabot/github_actions/actions/github-script-9` | Bump actions/github-script from 7 to 9 | 🔄 | 75d ago |
+| `dependabot/github_actions/actions/stale-11` | Bump actions/stale from 9 to 11 | 🔄 | 75d ago |
+| `dependabot/github_actions/crazy-max/ghaction-github-labeler-6` | Bump crazy-max/ghaction-github-labeler f | 🔄 | 75d ago |
+| `dependabot/github_actions/dorny/paths-filter-4` | Bump dorny/paths-filter from 3 to 4 | 🔄 | 75d ago |
+| `dependabot/npm_and_yarn/kawaii-shiritori/baseline-browser-mapping-2.11.44` | Bump baseline-browser-mapping in /kawaii | 🔄 | 5d ago |
 | `dependabot/npm_and_yarn/kawaii-shiritori/body-parser-1.20.9` | Bump body-parser from 1.20.5 to 1.20.9 i | 🔄 | 45d ago |
 | `dependabot/npm_and_yarn/kawaii-shiritori/brace-expansion-1.1.22` | Bump brace-expansion from 1.1.15 to 1.1. | 🔄 | 6d ago |
 
 ## 🎯 Active Work
 
 ### Open Issues by Type
-- 🐛 **Bugs**: 79
+- 🐛 **Bugs**: 80
 - ✨ **Features**: 0
 - 📋 **Other**: 1
 
