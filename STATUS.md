@@ -1,13 +1,13 @@
 # 📊 Project Status Dashboard
 
-> Last updated: Sat, 26 Dec 2026 03:46:36 GMT
+> Last updated: Sat, 26 Dec 2026 12:05:30 GMT
 
 ## 🎯 Overall Health
 
 | Metric | Status | Value |
 |--------|--------|-------|
-| **Build Success Rate** | 🔴 | 48.0% |
-| **Open Issues** | 🔴 | 75 |
+| **Build Success Rate** | 🔴 | 44.0% |
+| **Open Issues** | 🔴 | 76 |
 | **Open PRs** | 🟢 | 0 |
 | **Latest Deployment** | 🔴 | in_progress |
 | **Commits (24h)** | 🟡 | 3 |
@@ -20,7 +20,7 @@
 | `claude/shiritori-game-main-0qyb3h` | fix(ci): unblock unit tests and app buil | 🔄 | 171d ago |
 | `dependabot/github_actions/actions/stale-11` | Bump actions/stale from 9 to 11 | 🔄 | 85d ago |
 | `dependabot/npm_and_yarn/kawaii-shiritori/baseline-browser-mapping-2.11.46` | Bump baseline-browser-mapping in /kawaii | 🔄 | 4d ago |
-| `dependabot/npm_and_yarn/kawaii-shiritori/body-parser-1.20.9` | Bump body-parser from 1.20.5 to 1.20.9 i | 🔄 | 55d ago |
+| `dependabot/npm_and_yarn/kawaii-shiritori/body-parser-1.20.9` | Bump body-parser from 1.20.5 to 1.20.9 i | 🔄 | 56d ago |
 | `dependabot/npm_and_yarn/kawaii-shiritori/brace-expansion-1.1.22` | Bump brace-expansion from 1.1.15 to 1.1. | 🔄 | 16d ago |
 | `dependabot/npm_and_yarn/kawaii-shiritori/browserslist-4.30.0` | Bump browserslist from 4.28.5 to 4.30.0  | 🔄 | 4d ago |
 | `dependabot/npm_and_yarn/kawaii-shiritori/cross-spawn-7.1.2` | Bump cross-spawn from 7.0.6 to 7.1.2 in  | 🔄 | 15d ago |
@@ -30,7 +30,7 @@
 ## 🎯 Active Work
 
 ### Open Issues by Type
-- 🐛 **Bugs**: 74
+- 🐛 **Bugs**: 75
 - ✨ **Features**: 0
 - 📋 **Other**: 1
 
