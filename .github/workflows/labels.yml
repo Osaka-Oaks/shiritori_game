@@ -49,7 +49,7 @@ jobs:
     # and the PROJECT_URL below. Skips gracefully until configured.
     if: ${{ vars.PROJECT_URL != '' }}
     steps:
-      - uses: actions/add-to-project@v1
+      - uses: actions/add-to-project@v2
         with:
           project-url: ${{ vars.PROJECT_URL }}
           github-token: ${{ secrets.ADD_TO_PROJECT_PAT }}
