@@ -152,7 +152,7 @@ jobs:
           cache-dependency-path: shiritori-online/package-lock.json
       - working-directory: shiritori-online
         run: npm ci --prefer-offline --no-audit
-      - uses: actions/cache@v4
+      - uses: actions/cache@v6
         with:
           path: shiritori-online/.eslintcache
           key: eslint-online-${{ hashFiles('shiritori-online/src/**', 'shiritori-online/eslint.config.*') }}
@@ -177,7 +177,7 @@ jobs:
           cache-dependency-path: kawaii-shiritori/package-lock.json
       - working-directory: kawaii-shiritori
         run: npm ci --prefer-offline --no-audit
-      - uses: actions/cache@v4
+      - uses: actions/cache@v6
         with:
           path: kawaii-shiritori/.eslintcache
           key: eslint-kawaii-${{ hashFiles('kawaii-shiritori/src/**', 'kawaii-shiritori/eslint.config.*') }}
@@ -320,7 +320,7 @@ jobs:
           cache: npm
           cache-dependency-path: shiritori-online/package-lock.json
 
-      - uses: actions/cache@v4
+      - uses: actions/cache@v6
         with:
           path: |
             shiritori-online/node_modules
@@ -400,7 +400,7 @@ jobs:
           cache: npm
           cache-dependency-path: kawaii-shiritori/package-lock.json
 
-      - uses: actions/cache@v4
+      - uses: actions/cache@v6
         with:
           path: |
             kawaii-shiritori/node_modules
@@ -481,7 +481,7 @@ jobs:
         with:
           node-version-file: .nvmrc
 
-      - uses: actions/cache@v4
+      - uses: actions/cache@v6
         with:
           path: ~/.npm/_npx
           key: firebase-tools-${{ env.FIREBASE_TOOLS_VERSION }}
@@ -536,7 +536,7 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version-file: .nvmrc
-      - uses: actions/cache@v4
+      - uses: actions/cache@v6
         with:
           path: ~/.npm/_npx
           key: firebase-tools-${{ env.FIREBASE_TOOLS_VERSION }}
@@ -581,7 +581,7 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version-file: .nvmrc
-      - uses: actions/cache@v4
+      - uses: actions/cache@v6
         with:
           path: ~/.npm/_npx
           key: firebase-tools-${{ env.FIREBASE_TOOLS_VERSION }}
@@ -620,7 +620,7 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version-file: .nvmrc
-      - uses: actions/cache@v4
+      - uses: actions/cache@v6
         with:
           path: ~/.npm/_npx
           key: firebase-tools-${{ env.FIREBASE_TOOLS_VERSION }}

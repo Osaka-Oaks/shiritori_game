@@ -39,7 +39,7 @@ jobs:
 
       # Aggressive caching strategy
       - name: Cache node_modules
-        uses: actions/cache@v3
+        uses: actions/cache@v6
         id: cache-node-modules
         with:
           path: |
@@ -51,7 +51,7 @@ jobs:
             ${{ runner.os }}-node-${{ env.CACHE_VERSION }}-
 
       - name: Cache build output
-        uses: actions/cache@v3
+        uses: actions/cache@v6
         with:
           path: |
             ${{ matrix.app }}/dist
@@ -123,7 +123,7 @@ jobs:
           cache: "npm"
 
       - name: Cache dependencies
-        uses: actions/cache@v3
+        uses: actions/cache@v6
         with:
           path: ${{ matrix.app }}/node_modules
           key: ${{ runner.os }}-node-${{ env.CACHE_VERSION }}-${{ matrix.app }}-${{ hashFiles(format('{0}/package-lock.json', matrix.app)) }}
